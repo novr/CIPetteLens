@@ -49,11 +49,11 @@ dependencies = [
 [project.optional-dependencies]
 # Development dependencies
 dev = [
-    "pytest>=7.4.0",          # Testing framework
-    "ruff>=0.1.0",            # Fast linter
-    "black>=23.0.0",          # Code formatter
-    "isort>=5.12.0",          # Import sorter
-    "mypy>=1.5.0",            # Type checker
+    "pytest>=9.0.3",          # Testing framework
+    "ruff>=0.15.10",            # Fast linter
+    "black>=26.3.1",          # Code formatter
+    "isort>=8.0.1",          # Import sorter
+    "mypy>=1.20.0",            # Type checker
     "types-PyYAML>=6.0.0",    # PyYAML type stubs
 ]
 
