@@ -43,7 +43,7 @@ classifiers = [
 # Core dependencies
 dependencies = [
     "flask>=3.0.3",           # Web framework
-    "python-dotenv>=1.0.1",   # Environment variable management
+    "python-dotenv>=1.2.2",   # Environment variable management
 ]
 
 [project.optional-dependencies]
